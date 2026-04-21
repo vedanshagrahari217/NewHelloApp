@@ -1,9 +1,17 @@
 package org.example;
 
 public class HelloApp {
-
     public static void main(String[] args) {
-        System.out.println("Hello World");
-    }
+        String name;
 
+        // Check if a command-line argument is provided
+        if (args.length > 0) {
+            name = args[0];
+        } else {
+            name = "World"; // Default value
+        }
+
+        // Display greeting
+        System.out.println("Hello, " + name + "!");
+    }
 }
